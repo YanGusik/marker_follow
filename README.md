@@ -1,0 +1,31 @@
+# Marker Ripple
+
+A small panel for Premiere Pro that moves your sequence markers together with your clips.
+
+I leave a lot of markers on the timeline, and every time I moved a clip, the markers stayed where they were. Fixing them by hand got old pretty fast, so here we are.
+
+![demo](demo.gif)
+
+## What it does
+
+Move one or more clips and the markers above them move by the same amount. Undo takes two steps: the first Ctrl+Z puts the markers back, the second one puts the clip back.
+
+## Install
+
+You need Premiere Pro 25.6 or newer. I use it on 25.6.4.
+
+**With Creative Cloud:** download the `.ccx` from Releases and double-click it.
+
+**Without it (Windows):** copy `manifest.json`, `index.html` and `main.js` into
+
+    %APPDATA%\Adobe\UXP\Plugins\External\com.example.markerripple_0.3.0
+
+Restart Premiere, then open Window > UXP Plugins > Marker Ripple. You can close the panel after that.
+
+## Things it can't do yet
+
+- If another clip under the marker stays in place (a long music track, for example), the marker stays too.
+- Ripple delete and inserts are left to Premiere. Keep Markers > Ripple Sequence Markers turned on and the two work together.
+- Identical copies of a clip are told apart by selection, so in rare cases the wrong markers may move.
+
+It changes markers in your project, so save a copy before you try it on something important.
