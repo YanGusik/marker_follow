@@ -14,7 +14,7 @@ Move one or more clips and the markers above them move by the same amount. Undo 
 
 You need Premiere Pro 25.6 or newer. I use it on 25.6.4.
 
-**With Creative Cloud:** download the `.ccx` from Releases and double-click it.
+**With Creative Cloud:** download the `.ccx` from [Releases](https://github.com/YanGusik/marker_ripple/releases/download/0.3.0/Marker.Ripple-0.3.0.ccx) and double-click it.
 
 **Without it (Windows):** copy `manifest.json`, `index.html` and `main.js` into
 
