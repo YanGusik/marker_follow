@@ -1,14 +1,22 @@
 # Marker Ripple
 
-A small panel for Premiere Pro that moves your sequence markers together with your clips.
+A small panel for Premiere Pro that moves your sequence markers together
+with your clips, including when you use Track Select Forward.
 
-I leave a lot of markers on the timeline, and every time I moved a clip, the markers stayed where they were. Fixing them by hand got old pretty fast, so here we are.
+I leave a lot of markers on the timeline, and every time I grabbed everything
+with Track Select Forward and moved it, the markers stayed where they were.
+Fixing them by hand got old pretty fast, so here we are.
 
 ![demo](demo.gif)
 
 ## What it does
 
-Move one or more clips and the markers above them move by the same amount. Undo takes two steps: the first Ctrl+Z puts the markers back, the second one puts the clip back.
+Select clips with Track Select Forward (A), drag them, and the markers above
+them move by the same amount. It works with a regular move of one or more
+clips too.
+
+Undo takes two steps: the first Ctrl+Z puts the markers back, the second one
+puts the clip back.
 
 ## Install
 
