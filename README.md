@@ -1,7 +1,7 @@
 # Marker Ripple
 
 A small panel for Premiere Pro that moves your sequence markers together
-with your clips, including when you use Track Select Forward.
+with your clips, including when you use **Track Select Forward**.
 
 I leave a lot of markers on the timeline, and every time I grabbed everything
 with Track Select Forward and moved it, the markers stayed where they were.
